@@ -14,8 +14,8 @@
 
 ## Скачивание
 
-Публичная бета **0.2.0** готовится к выпуску. Установочный образ появится в разделе **Releases** после проверки Apple.
+[Скачать CPUlse 0.2.0 beta 43 для Mac (DMG)](https://github.com/fedorenkodenis/CPUlse/releases/download/v0.2.0-beta.43/CPUlse-Frost-1.2-0.2.0-beta43.dmg) · [Страница выпуска](https://github.com/fedorenkodenis/CPUlse/releases/tag/v0.2.0-beta.43)
 
-Требования к бета-версии — **Mac с Apple Silicon и macOS 14 или новее**.
+Бета для **Mac с Apple Silicon и macOS 14 или новее**. Откройте скачанный DMG и перенесите CPUlse в «Программы». Сборка имеет локальную подпись и не проходила нотариализацию Apple. macOS может заблокировать первый запуск.
 
 [Кейс CPUlse в портфолио PINK CODE](https://pink-code.pro/cases#cpulse)
